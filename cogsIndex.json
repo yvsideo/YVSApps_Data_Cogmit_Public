@@ -1,3 +1,9 @@
 {
-  "cogs": []
+  "cogs": [
+    {
+      "id": "yvsideo_20261221203443",
+      "title": "Test1",
+      "path": "NPPCogs/yvsideo_20261221203443"
+    }
+  ]
 }
